@@ -1,0 +1,71 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f4f6f8;
+    color: #172a3a;
+}
+
+header {
+    background: #172a3a;
+    color: white;
+    padding: 28px 20px;
+    border-radius: 0 0 22px 22px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+main {
+    padding: 20px;
+}
+
+.search {
+    margin-bottom: 20px;
+}
+
+.search input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+.welcome {
+    background: #294457;
+    color: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.welcome p {
+    margin-top: 10px;
+    line-height: 1.7;
+    color: #d5e0e8;
+}
+
+.books h2 {
+    margin-bottom: 15px;
+}
+
+#book-list {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    color: #64748b;
+    text-align: center;
+}
