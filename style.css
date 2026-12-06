@@ -63,9 +63,37 @@ main {
 }
 
 #book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    text-align: left;
+}
+
+.book-card {
     background: white;
     padding: 20px;
     border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.book-card h3 {
+    color: #172a3a;
+    font-size: 17px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.book-card p {
     color: #64748b;
-    text-align: center;
+    margin-bottom: 15px;
+}
+
+.book-card a {
+    display: inline-block;
+    background: #294457;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
 }
