@@ -72,3 +72,10 @@ searchInput.addEventListener("input", () => {
 });
 
 displayBooks(books);
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+            .then(() => console.log("Library is ready"))
+            .catch(error => console.error(error));
+    });
+}
