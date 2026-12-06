@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "my-library-v1";
+const CACHE_NAME = "my-library-v2";
 
 const FILES_TO_CACHE = [
     "./",
@@ -33,10 +33,8 @@ self.addEventListener("fetch", event => {
     if (event.request.method !== "GET") return;
 
     event.respondWith(
-        caches.match(event.request).then(cached => {
-            if (cached) return cached;
-
-            return fetch(event.request);
-        })
+        fetch(event.request).catch(() =>
+            caches.match(event.request)
+        )
     );
 });
